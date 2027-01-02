@@ -30,7 +30,7 @@ class HomePage extends StatelessWidget {
           child: Container(
             width: 200,
             height: 200,
-            color: Colors.blue,
+            color: const Color.fromARGB(15, 158, 158, 158),
             child: Column(
               mainAxisAlignment: MainAxisAlignment.center,
               crossAxisAlignment: CrossAxisAlignment.center,
